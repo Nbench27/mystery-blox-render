@@ -1,15 +1,13 @@
-
 {
   "name": "mystery-blox-render",
   "version": "1.0.0",
-  "description": "Serveur de création automatique des vidéos Mystery Blox",
-  "main": "server.js",
+  "private": true,
+  "type": "module",
+  "description": "Service de montage FFmpeg de Mystery Blox Studio : 8 clips + voix off → MP4 61 s, 1080×1920, 30 FPS, H.264/AAC.",
   "scripts": {
     "start": "node server.js"
   },
-  "dependencies": {
-    "express": "^4.21.2",
-    "cors": "^2.8.5",
-    "ffmpeg-static": "^5.2.0"
+  "engines": {
+    "node": ">=20"
   }
 }
